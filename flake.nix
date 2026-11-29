@@ -60,6 +60,7 @@
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
+    #nix-craftapps
     nix-craftapps = {
       url                         = "github:olafkfreund/nix-craftapps";
       inputs.nixpkgs.follows      = "nixpkgs";

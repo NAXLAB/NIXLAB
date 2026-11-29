@@ -12,9 +12,7 @@
 
     switch = "sudo nixos-rebuild switch --flake /etc/nixos#zaigomaat";
     build = "sudo nixos-rebuild build --flake /etc/nixos#zaigomaat";
-    flake = "sudo nix flake update"; 
-    garbage = "
-    ";
+    flake = "nix flake update"; 
 
   };
 
