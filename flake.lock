@@ -321,16 +321,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1795832974,
+        "narHash": "sha256-XN5NAtLERsuB/F5DWyeUxpxILlFEHbNSUaBYOIzRJp4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "8ce6465c7afa9179ae4f6d785e1f06dc1a5a6862",
         "type": "github"
       },
       "original": {
         "owner": "nixos",
-        "ref": "nixos-unstable",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -380,11 +380,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795932148,
-        "narHash": "sha256-Z6XF1y5WlLUO5OzUyA98THdiPDolMgAlvIrI8ASZTIw=",
+        "lastModified": 1795935133,
+        "narHash": "sha256-R83JUoiuI6viI5maIlWdtQdU/oYv0xjJkwjeLrylaEA=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "d22216a821b30971bcb6a6ac39fac2f8ecec7372",
+        "rev": "c0863c547072b733931cb8c3977ae70b96bdf94a",
         "type": "github"
       },
       "original": {
