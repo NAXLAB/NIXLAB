@@ -12,7 +12,7 @@
     enable          = true;
     autoUpdate      = true;
     autoBuild       = true;
-    checkFrequency  = "weekly";
+    checkFrequency  = "daily";
     checkTime       = "06:00";
     directory       = "/etc/nixos";
   };
