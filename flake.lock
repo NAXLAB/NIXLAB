@@ -23,11 +23,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1796377165,
-        "narHash": "sha256-CsfWwb7kHHWnNzERWIPTyE+TRL2vzJwXb2CeI26jpa4=",
+        "lastModified": 1796395091,
+        "narHash": "sha256-LrhQCUFM1uwzAOoWEwMb6oT2WHVAQkpSx7+AkzfDozI=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "3447923f5e95a679e0eb357decb8f57260e6c31c",
+        "rev": "562a3b6881202f851ca8eb38a6fb0a3720e96037",
         "type": "github"
       },
       "original": {
@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796377419,
-        "narHash": "sha256-yycSmflfiTggqhqoWdA4pqirYYXd07sOfO5LWtL2jOY=",
+        "lastModified": 1796442745,
+        "narHash": "sha256-7hmTrk87sjj97q+Fda+37gNOi+ZxgE+Pu3enbY/h/7w=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "f5434492729601daa7e5cdc2d0734d8204dfddbb",
+        "rev": "cb88a3749ed2f48c75cfb3cd0143c42bca852707",
         "type": "github"
       },
       "original": {
@@ -66,11 +66,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796338552,
-        "narHash": "sha256-MH8j3vKedlJmcsvS1s3FDulWy+s/ZnA/0u+fgEroEA0=",
+        "lastModified": 1796460590,
+        "narHash": "sha256-4L7MoZQtok0Y6cKPLw0B7gX84IfeMt2MvwjTVYRaRqo=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "4dec87d00c8ea131171365fbf9e206863bb93461",
+        "rev": "68dc9e601d6e61166039b7399ce86c88cdaa2358",
         "type": "github"
       },
       "original": {
@@ -191,11 +191,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796309565,
-        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
+        "lastModified": 1796442876,
+        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
+        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
         "type": "github"
       },
       "original": {
@@ -380,11 +380,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796378750,
-        "narHash": "sha256-ae9ro/bYTNIIt1dWfbytG2GeaN/1gdZsd6r5JDtVDWU=",
+        "lastModified": 1796466181,
+        "narHash": "sha256-dTMiily1zufnzqElpDGhnuwF9Ze6QZyRFGZhTwbViJs=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "30c5fc0f61426e565366451e66104ea55c285881",
+        "rev": "4d3f89be9b99c2a0ceb6debbe0b3bcb3c757a191",
         "type": "github"
       },
       "original": {

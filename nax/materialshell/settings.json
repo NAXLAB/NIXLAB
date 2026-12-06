@@ -693,6 +693,14 @@
           "privacyShowScreenShareIcon": false
         },
         {
+          "id": "notificationButton",
+          "enabled": true
+        },
+        {
+          "id": "separator",
+          "enabled": true
+        },
+        {
           "id": "sysmon",
           "enabled": true,
           "popout": "processes",
