@@ -8,5 +8,4 @@ in
   "smb.age".publicKeys                = [ zaigomaat ];
   "xdrive-share.age".publicKeys       = [ zaigomaat ];
   "nix-access-token.age".publicKeys   = [ zaigomaat ];
-
 }

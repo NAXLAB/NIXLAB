@@ -5,7 +5,7 @@
   inputs = {
 
     #Nix Packages
-    nixpkgs.url                   = "github:nixos/nixpkgs/nixos-26.11";
+    nixpkgs.url                   = "github:nixos/nixpkgs/nixos-unstable";
 
     #Agenix
     agenix = {
