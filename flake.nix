@@ -15,7 +15,7 @@
 
     #Dux Shell
     dms = {
-      url                         = "github:AvengeMedia/DankMaterialShell";
+      url                         = "github:duxlabs-dev/dux-shell/stable";
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
@@ -33,7 +33,7 @@
 
     #Quickshell
     quickshell = {
-      url                         = "git+https://git.outfoxxed.me/quickshell/quickshell/";
+      url                         = "github:quickshell-mirror/quickshell";
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
@@ -43,8 +43,8 @@
     };
 
     #Figma
-    figma-desktop = {
-      url                         = "github:NAXLAB/figma-desktop-flake";
+    figma-linux = {
+      url                         = "github:NAXLAB/figma-linux";
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
@@ -91,7 +91,7 @@
       nixpkgs,
       home-manager,
       nix-flatpak,
-      figma-desktop,
+      figma-linux,
       nix-craftapps,
       ...
     }:
@@ -120,7 +120,7 @@
 
         #Packages
         ./nax/packages/packages.nix
-        figma-desktop.nixosModules.default
+        figma-linux.nixosModules.default
         nix-flatpak.nixosModules.nix-flatpak
         nix-craftapps.nixosModules.default
         

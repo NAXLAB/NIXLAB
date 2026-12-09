@@ -23,11 +23,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1796395091,
-        "narHash": "sha256-LrhQCUFM1uwzAOoWEwMb6oT2WHVAQkpSx7+AkzfDozI=",
+        "lastModified": 1794150008,
+        "narHash": "sha256-04v9TZkFikV738/IQCqDqGj+ejT8R6/uwrsatDVlHdo=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "562a3b6881202f851ca8eb38a6fb0a3720e96037",
+        "rev": "0877466a25b8e191a865bf75d0e500de6351ae04",
         "type": "github"
       },
       "original": {
@@ -39,23 +39,23 @@
     "dms": {
       "inputs": {
         "dank-qml-common": "dank-qml-common",
-        "dux-qt-base": "dux-qt-base",
         "flake-compat": "flake-compat",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1796442745,
-        "narHash": "sha256-7hmTrk87sjj97q+Fda+37gNOi+ZxgE+Pu3enbY/h/7w=",
-        "owner": "AvengeMedia",
-        "repo": "DankMaterialShell",
-        "rev": "cb88a3749ed2f48c75cfb3cd0143c42bca852707",
+        "lastModified": 1794152448,
+        "narHash": "sha256-D8Ps69xp345EKBDqgznn5kDeb2UEOtNX5+wChMKGBDo=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-shell",
+        "rev": "43255a46ea01e9d0de1fe8ce9897c0d71566b2a8",
         "type": "github"
       },
       "original": {
-        "owner": "AvengeMedia",
-        "repo": "DankMaterialShell",
+        "owner": "duxlabs-dev",
+        "ref": "stable",
+        "repo": "dux-shell",
         "type": "github"
       }
     },
@@ -66,37 +66,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796460590,
-        "narHash": "sha256-4L7MoZQtok0Y6cKPLw0B7gX84IfeMt2MvwjTVYRaRqo=",
+        "lastModified": 1796752073,
+        "narHash": "sha256-c/p1kdT7VOSyazNYi/2M5aiM2JSvrsZNnyvPWxSrZF8=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "68dc9e601d6e61166039b7399ce86c88cdaa2358",
+        "rev": "35f3cf74b5b15ba9bc3494fd8610fb9d32c4e935",
         "type": "github"
       },
       "original": {
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "type": "github"
-      }
-    },
-    "dux-qt-base": {
-      "inputs": {
-        "nixpkgs": [
-          "dms",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796012303,
-        "narHash": "sha256-Qw9Bq2wvHm9avPg/DOFlAi5w12wpe0rfq6307LZf72k=",
-        "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
-        "rev": "f6514dfab2bdeb4d71e53f70431af3f55288e9de",
-        "type": "github"
-      },
-      "original": {
-        "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
         "type": "github"
       }
     },
@@ -112,7 +91,7 @@
         "url": "https://github.com/IliyaBrook/figma-linux/releases/download/126.10.10/figma-desktop-126.10.10-amd64.AppImage"
       }
     },
-    "figma-desktop": {
+    "figma-linux": {
       "inputs": {
         "figma-appimage": "figma-appimage",
         "nixpkgs": [
@@ -120,16 +99,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1792292823,
-        "narHash": "sha256-0mOS5Cv+Iq7shNeBgzx/TdggdRZe2Nfsw1Wrdoa/21A=",
+        "lastModified": 1796771379,
+        "narHash": "sha256-HcYe7JmhzCJpzAs21P/C8luGVz3lsB2UEVe3aYVERVs=",
         "owner": "NAXLAB",
-        "repo": "figma-desktop-flake",
-        "rev": "21255fc2b0e966fd3c4acbe6dbd0206ff7e4200b",
+        "repo": "figma-linux",
+        "rev": "7212a3392ef5c7dce7697bb65c2cc2b31dd97dbe",
         "type": "github"
       },
       "original": {
         "owner": "NAXLAB",
-        "repo": "figma-desktop-flake",
+        "repo": "figma-linux",
         "type": "github"
       }
     },
@@ -191,11 +170,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796442876,
-        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
@@ -344,15 +323,15 @@
       "locked": {
         "lastModified": 1792651682,
         "narHash": "sha256-TiCGqLMpNIy7FERewgfKVluPsLVF96uc6x6xwZnMjdQ=",
-        "ref": "refs/heads/master",
+        "owner": "quickshell-mirror",
+        "repo": "quickshell",
         "rev": "9b0f339b19057f4731bf3b48293307d7ef241671",
-        "revCount": 879,
-        "type": "git",
-        "url": "https://git.outfoxxed.me/quickshell/quickshell/"
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "https://git.outfoxxed.me/quickshell/quickshell/"
+        "owner": "quickshell-mirror",
+        "repo": "quickshell",
+        "type": "github"
       }
     },
     "root": {
@@ -360,7 +339,7 @@
         "agenix": "agenix",
         "dms": "dms",
         "dms-plugin-registry": "dms-plugin-registry",
-        "figma-desktop": "figma-desktop",
+        "figma-linux": "figma-linux",
         "goodsync": "goodsync",
         "home-manager": "home-manager",
         "mtsync": "mtsync",
@@ -380,11 +359,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796466181,
-        "narHash": "sha256-dTMiily1zufnzqElpDGhnuwF9Ze6QZyRFGZhTwbViJs=",
+        "lastModified": 1796768362,
+        "narHash": "sha256-ZJRpb34Od1vq4QH+1cGBBrqG/Oe5C228cxFGLm5yJpY=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "4d3f89be9b99c2a0ceb6debbe0b3bcb3c757a191",
+        "rev": "55447bec59578db96c1adcec833b05c2be67bc96",
         "type": "github"
       },
       "original": {
