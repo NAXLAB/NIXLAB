@@ -647,7 +647,7 @@
   "notificationCompactMode": true,
   "notificationPopupPosition": 3,
   "notificationHistoryMaxCount": 20,
-  "notificationFocusedMonitor": true,
+  "notificationFocusedMonitor": false,
   "osdPowerProfileEnabled": false,
   "updaterCheckOnStart": true,
   "screenPreferences": {
