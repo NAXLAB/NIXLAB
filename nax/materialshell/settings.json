@@ -202,10 +202,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": true,
       "indicatorStyle": "circle",
@@ -242,9 +244,7 @@
           "widgetId": "dockTrash",
           "enabled": true
         }
-      ],
-      "showEditWidgetsInContextMenu": true,
-      "showRunningApps": true
+      ]
     }
   ],
   "currentThemeCategory": "custom",
@@ -701,14 +701,30 @@
           "enabled": true
         },
         {
-          "id": "cpuTemp",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
-          "id": "gpuTemp",
+          "id": "sysmon",
           "enabled": true,
-          "selectedGpuIndex": 0,
-          "pciId": "1002:7550"
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "gpu:0000:03:00.0",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
           "id": "separator",
@@ -1059,7 +1075,7 @@
   "frameRounding": 0,
   "frameBarSize": 24,
   "frameBarInsetPadding": 0,
-  "configVersion": 42,
+  "configVersion": 51,
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "niriOverviewLauncherStyle": "spotlight",
@@ -1117,5 +1133,6 @@
   "terminalPalette": "default",
   "wallpaperBackgroundColorMode": "black",
   "radiusStrength": 50,
-  "scrollbarsEnabled": false
+  "scrollbarsEnabled": false,
+  "motionDuration": 0
 }
