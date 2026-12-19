@@ -48,6 +48,7 @@
   baobab                            # Disk usage (Disk Usage Analyzer)
   bazaar                            # Flatpak App store
   cine                              # Video Player
+  concessio                         # Learn File Permissions
   crosspipe                         # Audio patch bay 
   dialect                           # Translation Tool
   dopamine                          # Music
