@@ -9,7 +9,7 @@
 
   imports = [ inputs.nixos-updater.nixosModules.default ];
   programs.nixos-updater = {
-    enable          = true;
+    enable          = false;
     autoUpdate      = true;
     autoBuild       = true;
     checkFrequency  = "daily";
@@ -20,7 +20,7 @@
   nix.gc = {
   automatic = true;
   dates = "weekly";
-  options = "--delete-older-than 14d";
+  options = "--delete-older-than 7d";
 };
 
 }
