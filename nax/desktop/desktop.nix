@@ -7,7 +7,22 @@
   {
     
   #Enable Niri
-  programs.niri.enable = true;
+  programs.niri = {
+    enable = true;
+    package = inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri;
+  };
+
+
+  #Autologin - Lockscreen handles security
+  services.greetd = {
+    enable = true;
+      settings = {
+        default_session = {
+            command = "${config.programs.niri.package}/bin/niri-session";
+            user = "nax";
+        };
+      };
+    };
 
   systemd.tmpfiles.rules = [
 
@@ -29,6 +44,7 @@
     gnome.games.enable = false;
     gnome.gnome-keyring.enable = true;
   };
+
   programs.dconf.enable                           = true;
   security.polkit.enable                          = true;  
   security.pam.services.greetd.enableGnomeKeyring = true;

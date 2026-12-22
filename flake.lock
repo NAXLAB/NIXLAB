@@ -46,15 +46,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797875248,
-        "narHash": "sha256-h48bzgUIlBnHS4SYJJ7Kn2h+8xURsSLzekgXi/Ev+lo=",
+        "lastModified": 1797622960,
+        "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "fdbfae92052237773ffc4875e46ebe4a42bb3af4",
+        "rev": "52f8e6d44ec9b71078787df55e31fa548709e003",
         "type": "github"
       },
       "original": {
         "owner": "duxlabs-dev",
+        "ref": "stable",
         "repo": "dux-shell",
         "type": "github"
       }
@@ -66,11 +67,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797863032,
-        "narHash": "sha256-4zRZBvEXskLWet+zbr4OIg0uc9g0PiDzoDYCUO67KSA=",
+        "lastModified": 1797949740,
+        "narHash": "sha256-9I6fy1fc/EmCD0tjnw03c9uKjeNkE6yoRsll2725p3w=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "154e35cdaf701858f8fd746d87b00e8aa58263f3",
+        "rev": "7fd42614532e0d3839d1fcef4e2c866517e56ae0",
         "type": "github"
       },
       "original": {
@@ -191,11 +192,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797815796,
-        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
+        "lastModified": 1797947730,
+        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
+        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
         "type": "github"
       },
       "original": {
@@ -260,6 +261,26 @@
       "original": {
         "owner": "musnix",
         "repo": "musnix",
+        "type": "github"
+      }
+    },
+    "niri": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797957430,
+        "narHash": "sha256-mxEbvDM71YkPCQGufO6RPLfsL7vFPCm5AKk9u2aEMTM=",
+        "owner": "niri-wm",
+        "repo": "niri",
+        "rev": "c8c137d15ad550a5b955b6079d8cae53525df57a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "niri-wm",
+        "repo": "niri",
         "type": "github"
       }
     },
@@ -365,6 +386,7 @@
         "home-manager": "home-manager",
         "mtsync": "mtsync",
         "musnix": "musnix",
+        "niri": "niri",
         "nix-craftapps": "nix-craftapps",
         "nix-flatpak": "nix-flatpak",
         "nixos-updater": "nixos-updater",
@@ -380,11 +402,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797886056,
-        "narHash": "sha256-FnZrjTbQH4Hmvk3ZETNg7BtxZx4C2pGtgXn+thgi094=",
+        "lastModified": 1797958506,
+        "narHash": "sha256-mczNsSHNWmKIiS0vvZq6vGxG+rYrNw+LGB7QHk8QjOU=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "033a332f90d996233c7c59d78c1c6448deccb7fe",
+        "rev": "3a4657440e979f500794a5d72a6b7ff1ef55dd1a",
         "type": "github"
       },
       "original": {

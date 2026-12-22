@@ -9,7 +9,7 @@
 
   imports = [ inputs.nixos-updater.nixosModules.default ];
   programs.nixos-updater = {
-    enable          = false;
+    enable          = true;
     autoUpdate      = true;
     autoBuild       = true;
     checkFrequency  = "daily";

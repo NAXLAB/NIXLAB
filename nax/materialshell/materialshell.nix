@@ -17,18 +17,6 @@
             };
         };
 
-    #Autologin - Lockscreen handles security
-    services.greetd = {
-        enable = true;
-        settings = {
-        default_session = {
-            command = "${pkgs.niri}/bin/niri-session";
-            user = "nax";
-        };
-        };
-    };
-    
-
     environment.systemPackages = with pkgs; 
     [
         dux-search   #dms file search

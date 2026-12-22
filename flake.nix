@@ -13,9 +13,15 @@
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
+    #Niri
+    niri = {
+      url                         = "github:niri-wm/niri";
+      inputs.nixpkgs.follows      = "nixpkgs";
+    };
+
     #Dux Shell
     dms = {
-      url                         = "github:duxlabs-dev/dux-shell";
+      url                         = "github:duxlabs-dev/dux-shell/stable";
       inputs.nixpkgs.follows      = "nixpkgs";
     };
 
