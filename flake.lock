@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798090090,
-        "narHash": "sha256-ji/Lk1y0JLOlCnaLotwSqFl3OH9D2pAq7MgCddf8H80=",
+        "lastModified": 1798170563,
+        "narHash": "sha256-MbRToy5lWpTuxudFYY6yPmZNxGrMVs404S/zA1Pt5o8=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "9d24443e62758617403b4727eee083f7a27af404",
+        "rev": "527496a79c61b61d6fe01097fd121350c7d6ad1b",
         "type": "github"
       },
       "original": {
@@ -66,11 +66,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798085939,
-        "narHash": "sha256-KCw55mq+4ilTYkwufBtIfQOe7o40s4xJYP45XxjlMGg=",
+        "lastModified": 1798171223,
+        "narHash": "sha256-QQhWjc2faA6CeG8EJCDEzzj6nNbqxU5752a8zDoQ2/s=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "f6306d8d38562bcdb372be07e7366ee9bc755037",
+        "rev": "e95262d1898768bd1582d1590839a1e9b5d3e836",
         "type": "github"
       },
       "original": {
@@ -326,11 +326,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797631201,
-        "narHash": "sha256-GhNUIA5QB8j4dRph//PwS6oRTFDlFU6V5di1nGYqvvI=",
+        "lastModified": 1798170805,
+        "narHash": "sha256-PyeqiBu+Rp2+nFUhMAIa587XyjbCFO0eFNVljrMEY7s=",
         "owner": "NAXLAB",
         "repo": "nixos-updater",
-        "rev": "6be77842cdb98bf693dfbf5f13f96d4a87fe617c",
+        "rev": "2ecd8b441682bcecaf30c5eba3e2e4ae7d471b0b",
         "type": "github"
       },
       "original": {
@@ -401,11 +401,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798101805,
-        "narHash": "sha256-x0W+FyH5Bl2sp8XyvVkWx86/LHCW7H+IA8EsI2w4hyE=",
+        "lastModified": 1798169336,
+        "narHash": "sha256-mqZ8ookB2g8bfrcK5ukVVM3HH0eDrK+vSRir7QO8kSw=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "b294063f26b7ab30f7e0ca9e6365f7a8d9397359",
+        "rev": "c9c19b6bedda32d194a8e132fe82ffb0ea68da0c",
         "type": "github"
       },
       "original": {
